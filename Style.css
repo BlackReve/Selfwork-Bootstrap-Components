@@ -1,0 +1,26 @@
+#hero {
+    background-image: url("cinemaHero.png");
+    background-size: cover;     
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.carosello-piccolo {
+    max-width: 500px; /* lo fai piccolo! Cambia il numero come vuoi */
+    margin: 40px auto; /* lo centra */
+}
+
+.carosello-piccolo img {
+    height: 700px; /* riduce l'altezza */
+    object-fit: cover; /* evita l'immagine schiacciata */
+}
+
+.container-accordi {
+    margin-bottom: 20px;
+    
+}
+.lavora {
+    text-align: center;
+}
+
+
